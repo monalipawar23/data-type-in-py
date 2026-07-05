@@ -1,9 +1,5 @@
-a = 23 
-
-name = "mona"
-
-is_banned = True
-
-is_banned = False
-
-price = 7.67
+#This will print hello world
+print("Hello world")
+'''
+this is a multiline comments 
+'''
